@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>WTHFly | Fashion Shopping</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <div class="navbar">
+        <a href="#" class="logo">WTH<span>FLY</span></a>
+
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search products...">
+            <button onclick="searchProducts()"><i class="fas fa-search"></i></button>
+        </div>
+
+        <div class="nav-icons">
+            <div class="nav-item" onclick="openCart()">
+                <i class="fas fa-shopping-bag"></i>
+                <span>Bag <span id="bag-count">(0)</span></span>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div class="hero">
+    <div class="hero-content">
+        <h1>FLAT 50% OFF</h1>
+        <p>On Trendy Summer Collections</p>
+    </div>
+</div>
+
+<div class="container">
+    <div class="section-title">Best Sellers</div>
+    <div class="product-grid" id="product-grid"></div>
+</div>
+
+<div class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-header">
+        <h2>Shopping Bag</h2>
+        <button onclick="closeCart()"><i class="fas fa-times"></i></button>
+    </div>
+
+    <div class="cart-items" id="cart-items">
+        <p>Your bag is empty</p>
+    </div>
+
+    <div class="cart-footer">
+        <div class="total-amount">
+            <span>Total:</span>
+            <span id="total-price">₹0</span>
+        </div>
+        <button class="checkout-btn">Checkout</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
